@@ -3,6 +3,7 @@ title: "Tarana in Yaman"
 kind: "Bandish"
 raga: "yaman"
 taal: "Teentaal"
+composer: "Dr. Prabha Atre"
 files:
   - name: "Raga yaman tarana"
     kind: "Notes"
@@ -18,3 +19,4 @@ extra_videos:
     video: "https://youtu.be/zmbfO5ktWbo"
     when: "1986 (UCLA)"
 ---
+This was composed by Vidushi Dr. Prabha Atre. I learned it from her at UCLA Ethnomusicology Program in 1986 when she came as a visiting scholar, under Nazir Jairazbhoy.
