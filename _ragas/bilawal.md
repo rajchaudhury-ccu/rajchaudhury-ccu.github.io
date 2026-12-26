@@ -1,6 +1,7 @@
 ---
 title: "Bilawal"
 thaat: "Bilawal"
+time: "Morning"
 notes:
   - "Sa"
   - "Re"
