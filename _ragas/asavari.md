@@ -1,7 +1,8 @@
 ---
 title: "Asavari"
-also_spelled: "Asawari"
+also_spelled: "Asawari, Asabari"
 thaat: "Asavari"
+time: "Midday"
 notes:
   - "Sa"
   - "Re"
@@ -25,3 +26,4 @@ files:
     kind: "Notes"
     file: "/wp-content/uploads/2014/08/asavari-taans.jpg"
 ---
+There are famous bandishes in this raga. We performed the sargamgeet.
