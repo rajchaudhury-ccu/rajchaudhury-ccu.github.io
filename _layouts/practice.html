@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<article class="page"><h1>{{ page.title | escape }}</h1>
+{{ content }}
+{% include files.html list=page.files %}
+{% if page.videos.size > 0 %}<h2>Learn tabla with Debu Nayak</h2><ul class="index">{% for v in page.videos %}<li><a href="{{ v.video | escape }}">{{ v.title | escape }}</a></li>{% endfor %}</ul>{% endif %}
+{% assign tab = site.songs | where: 'kind', 'Tabla' %}{% if tab.size > 0 %}<h2>Tabla compositions</h2><ul class="plain">{% for s in tab %}<li><a href="{{ s.url | relative_url }}">{{ s.title | escape }}</a></li>{% endfor %}</ul>{% endif %}
+</article>

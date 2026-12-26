@@ -1,0 +1,1 @@
+{%- capture ks -%}{% for c in site.concerts %}{{ c.sort_date | date: '%Y%m%d' | default: '00000000' }}|{{ c.url }}{% unless forloop.last %}~{% endunless %}{% endfor %}{%- endcapture -%}{%- assign ks = ks | split: '~' | sort | reverse -%}{%- for k in ks -%}{{ k | split: '|' | last }}{% unless forloop.last %}~{% endunless %}{%- endfor -%}

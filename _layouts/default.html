@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% assign st = site.data.settings %}{% assign heading = page.title %}{% if page.collection == 'ragas' %}{% capture heading %}Raga {{ page.title }}{% endcapture %}{% endif %}
+<title>{% if page.url == '/' %}{{ st.site_name }}: {{ st.home_heading }}{% else %}{{ heading | escape }} | {{ st.site_name }}{% endif %}</title>
+<meta name="description" content="{% if page.collection %}{{ heading | escape }}: notes, recordings and performances. {% endif %}{{ site.description | escape }}">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;600;700&family=Tiro+Bangla&display=swap">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+<link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wide">
+<a class="site-name" href="{{ '/' | relative_url }}">{{ st.site_name }}</a>
+<nav aria-label="Main">{% assign nav = 'Ragas,Songs,Concerts,Practice,Classes,About' | split: ',' %}{% for n in nav %}{% assign low = n | downcase %}{% capture u %}/{{ low }}/{% endcapture %}<a href="{{ u | relative_url }}"{% if page.url == u %} aria-current="page"{% endif %}>{{ n }}</a>{% endfor %}</nav>
+</div></header>
+<main id="main">
+{{ content }}
+</main>
+<footer class="site-foot"><div class="wide two">
+<div><p class="foot-name">South Alabama Indian Music Ensemble</p><p>{{ st.footer_text }}</p></div>
+<div><p><a href="https://www.youtube.com/cnumusc118">Concert videos on YouTube</a><br><a href="https://www.facebook.com/AuburnIndianMusic">Facebook page</a></p>{% include search-form.html id="foot-q" %}</div>
+</div></footer>
+<script src="{{ '/assets/site.js' | relative_url }}" defer></script>
+</body>
+</html>

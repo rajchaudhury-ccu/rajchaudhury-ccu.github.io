@@ -1,0 +1,21 @@
+---
+title: "Tomari Gehe Paliccho Snehe"
+kind: "Rabindrasangeet"
+raga: "khamaj"
+taal: "Dadra"
+composer: "Rabindranath Tagore"
+language: "Bengali"
+files:
+  - name: "\"Tomari Gehe P..."
+    kind: "Notes"
+    link: "https://docs.google.com/document/d/14redJ6cm4bYRTlxbe33vaYqg7vS0u66xnO-sVEnatH0/edit?usp=drive_web"
+    semester: "Spring 2026"
+  - name: "Baaji Baaji Tomari Gehe"
+    kind: "Notes"
+    link: "https://drive.google.com/file/d/1CaSIxhQr1Or5G2w2smyqWhpTzVH3vp2i/view?usp=drive_web"
+    semester: "Spring 2026"
+  - name: "Baaji Baaji Tomari Gehe"
+    kind: "Audio"
+    link: "https://drive.google.com/file/d/1hohak-4kSwg4bB3JGwKdTLcoNkAoDx-d/view?usp=drive_web"
+    semester: "Fall 2024"
+---

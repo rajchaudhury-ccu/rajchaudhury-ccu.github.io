@@ -1,0 +1,4 @@
+---
+permalink: "/raga/"
+to: "/ragas/"
+---

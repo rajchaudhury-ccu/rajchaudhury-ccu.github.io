@@ -1,0 +1,3 @@
+{%- capture id -%}{% include ytid.html link=include.link %}{%- endcapture -%}{%- if id != '' -%}
+<a class="video" href="{{ include.link | escape }}" data-id="{{ id }}"{% if include.no_embed %} data-out="1"{% endif %}><img src="https://i.ytimg.com/vi/{{ id }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span><span class="video-title">{% if include.no_embed %}Watch on YouTube: {% else %}Play: {% endif %}{{ include.title | escape }}</span></a>
+{%- endif -%}

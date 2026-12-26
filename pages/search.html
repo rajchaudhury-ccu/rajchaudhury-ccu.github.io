@@ -1,0 +1,8 @@
+---
+layout: default
+title: Search
+permalink: /search/
+sitemap: false
+---
+<article class="page"><h1>Search</h1>{% include search-form.html id="page-q" %}<div id="results" aria-live="polite" style="margin-top:2rem"></div>
+<script type="application/json" id="search-data">[{% for r in site.ragas %}{"t":{{ r.title | prepend: 'Raga ' | jsonify }},"a":{{ r.also_spelled | default: '' | jsonify }},"x":{{ r.thaat | default: '' | jsonify }},"k":"raga","u":{{ r.url | relative_url | jsonify }}},{% endfor %}{% for s in site.songs %}{% capture x %}{{ s.composer }} {{ s.raga }} {{ s.taal }} {{ s.kind }} {{ s.language }}{% endcapture %}{"t":{{ s.title | jsonify }},"a":{{ s.also_spelled | default: '' | jsonify }},"x":{{ x | jsonify }},"k":{{ s.kind | default: 'song' | downcase | jsonify }},"u":{{ s.url | relative_url | jsonify }}},{% endfor %}{% for c in site.concerts %}{% capture x %}{% for i in c.program %}{{ i.title }} {% endfor %}{% endcapture %}{"t":{{ c.title | jsonify }},"a":"","x":{{ x | jsonify }},"k":"concert","u":{{ c.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]</script></article>

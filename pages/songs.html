@@ -1,0 +1,7 @@
+---
+layout: default
+title: Songs
+permalink: /songs/
+---
+<article class="page"><h1>Songs</h1><p>Songs and compositions, grouped by type. Each page links back to its raga.</p>
+{% for k in site.data.kinds %}{% assign g = site.songs | where: 'kind', k.name | sort: 'title' %}{% if g.size > 0 %}<h2>{{ k.plural }}</h2><ul class="index">{% for s in g %}{% capture ru %}/ragas/{{ s.raga }}/{% endcapture %}{% assign r = site.ragas | where: 'url', ru | first %}<li><a href="{{ s.url | relative_url }}">{{ s.title | escape }}</a>{% if r %}{% unless s.title contains r.title %} ({{ r.title | escape }}){% endunless %}{% endif %}</li>{% endfor %}</ul>{% endif %}{% endfor %}</article>

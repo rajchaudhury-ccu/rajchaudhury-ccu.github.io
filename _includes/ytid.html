@@ -1,0 +1,1 @@
+{%- assign v = include.link | replace: 'youtu.be/', '~' | replace: '?v=', '~' | replace: '&v=', '~' | replace: '/embed/', '~' | replace: '/live/', '~' | replace: '/shorts/', '~' -%}{%- if v contains '~' -%}{{ v | split: '~' | last | slice: 0, 11 }}{%- endif -%}

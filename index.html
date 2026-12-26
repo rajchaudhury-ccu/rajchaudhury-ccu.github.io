@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{% assign st = site.data.settings %}{% assign ragas = site.ragas | sort: 'title' %}
+<section class="day" aria-labelledby="day-title">
+<div class="day-title"><h1 id="day-title">{{ st.home_heading }}</h1></div>
+<svg class="day-sky" viewBox="0 0 1000 330" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#ffb04a"/></linearGradient><mask id="cres"><rect width="1000" height="330" fill="#fff"/><circle cx="923" cy="112" r="47" fill="#000"/></mask></defs><circle cx="500" cy="190" r="78" fill="url(#sun)"/><g fill="#fff4d6"><circle cx="630" cy="60" r="1.6"/><circle cx="665" cy="130" r="2.2"/><circle cx="700" cy="45" r="1.4"/><circle cx="735" cy="185" r="1.8"/><circle cx="770" cy="90" r="2.4"/><circle cx="812" cy="150" r="1.5"/><circle cx="838" cy="40" r="2"/><circle cx="860" cy="215" r="1.6"/><circle cx="968" cy="230" r="2"/><circle cx="980" cy="52" r="1.7"/><circle cx="690" cy="235" r="1.5"/><circle cx="925" cy="255" r="1.4"/></g><circle cx="900" cy="125" r="52" fill="#fdf0cf" mask="url(#cres)"/></svg>
+<div class="day-grid">
+{% assign bands = 'dawn:Early morning,noon:Midday and afternoon,dusk:Evening,late:Late evening,deep:Late night' | split: ',' %}{% for b in bands %}{% assign p = b | split: ':' %}<div class="day-band {{ p[0] }}"><h2>{{ p[1] }}</h2><ul>{% for r in ragas %}{% assign t = nil %}{% if r.time and r.time != '' %}{% assign t = site.data.times | where: 'name', r.time | first %}{% endif %}{% if t and t.band == p[0] %}<li><a href="{{ r.url | relative_url }}">{{ r.title | escape }}</a></li>{% endif %}{% endfor %}</ul></div>
+{% endfor %}</div>
+<div class="seasons">{% assign bands = 'spring:Spring,rain:Rainy season' | split: ',' %}{% for b in bands %}{% assign p = b | split: ':' %}<div class="{{ p[0] }}"><h2>{{ p[1] }}</h2>{% for r in ragas %}{% if r.time == p[1] %}<a href="{{ r.url | relative_url }}">{{ r.title | escape }}</a>{% endif %}{% endfor %}</div>{% endfor %}</div>
+</section>
+{% capture ord %}{% include concert-order.html %}{% endcapture %}{% assign ord = ord | split: '~' %}{% assign last = site.concerts | where: 'url', ord[0] | first %}{% assign first = site.concerts | where: 'url', ord.last | first %}
+<section class="band"><div class="wide two latest"><div>{% if last.main_video and last.main_video != '' %}{% include main-video.html concert=last %}{% endif %}</div>
+<div><h2>{{ last.title | escape }} concert</h2>{% if last.details and last.details != '' %}<p>{{ last.details | escape }}</p>{% endif %}<ul class="resources">{% for i in last.program limit: 6 %}{% assign href = '' %}{% if i.songs.size > 0 %}{% capture href %}/songs/{{ i.songs[0] }}/{% endcapture %}{% elsif i.ragas.size > 0 %}{% capture href %}/ragas/{{ i.ragas[0] }}/{% endcapture %}{% endif %}<li>{% if href != '' %}<a href="{{ href | relative_url }}">{{ i.title | escape }}</a>{% else %}{{ i.title | escape }}{% endif %}</li>{% endfor %}</ul><p><a href="{{ last.url | relative_url }}">See the full program and videos</a></p></div></div></section>
+<section class="band peacock"><div class="wide"><h2>Find a piece</h2><div class="four">
+<div><h3>By raga</h3><p>{{ site.ragas.size }} ragas. Compositions from every semester are gathered on one page.</p><p><a href="{{ '/ragas/' | relative_url }}">All ragas</a></p></div>
+<div><h3>By song</h3><p>{{ site.songs.size }} bandishes, Rabindrasangeet, bhajans, folk and film songs.</p><p><a href="{{ '/songs/' | relative_url }}">All songs</a></p></div>
+<div><h3>By semester</h3><p>{{ site.concerts.size }} concert programs, from {{ first.title }} to {{ last.title }}.</p><p><a href="{{ '/concerts/' | relative_url }}">All concerts</a></p></div>
+<div><h3>New to this?</h3><p>Learn your sargam, sing paltas and try the first tabla strokes.</p><p><a href="{{ '/practice/' | relative_url }}">Start practicing</a></p></div>
+</div></div></section>
+<section class="band haldi"><div class="wide two class"><div><h2>{{ st.class_heading }}</h2><p>{{ st.class_text }}</p></div><div>{% if st.register_link and st.register_link != '' %}<p><a href="{{ st.register_link }}">Register through Continuing Education</a></p>{% endif %}<p><a href="{{ '/classes/' | relative_url }}">About the classes</a></p></div></div></section>

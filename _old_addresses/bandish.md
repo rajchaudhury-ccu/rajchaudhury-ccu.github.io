@@ -1,0 +1,4 @@
+---
+permalink: "/bandish/"
+to: "/songs/"
+---

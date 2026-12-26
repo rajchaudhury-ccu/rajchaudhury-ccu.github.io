@@ -1,0 +1,7 @@
+---
+layout: default
+title: Concerts
+permalink: /concerts/
+---
+{% capture ord %}{% include concert-order.html %}{% endcapture %}{% assign ord = ord | split: '~' %}<article class="page"><h1>Concerts</h1><p>Concert programs by semester, with video where it exists.</p>
+<ul class="index">{% for u in ord %}{% assign c = site.concerts | where: 'url', u | first %}<li><a href="{{ c.url | relative_url }}">{{ c.title | escape }}</a>{% if c.program.size > 1 %} ({{ c.program.size }} pieces){% endif %}</li>{% endfor %}</ul></article>

@@ -1,0 +1,147 @@
+# Editing forms for Pages CMS (app.pagescms.org).
+media:
+  - name: files
+    label: Uploaded notes and audio
+    input: files
+    output: /files
+  - name: oldfiles
+    label: Files from the old site
+    input: wp-content/uploads
+    output: /wp-content/uploads
+settings:
+  content:
+    merge: true
+components:
+  resources:
+    type: object
+    label: Notes and recordings
+    list:
+      collapsible: {collapsed: true, summary: "{fields.name}"}
+    fields:
+      - {name: name, label: Name shown on the page, type: string, required: true}
+      - {name: kind, label: Notes or audio, type: select, required: true, default: Notes, options: {values: [Notes, Audio]}}
+      - {name: file, label: Upload a file, type: file, description: "Upload a PDF, picture or recording under 25 MB. Leave empty if you use a link instead.", options: {media: files}}
+      - {name: link, label: Or paste a link, type: string, description: "A Google Drive, YouTube or other web link. For Drive, share it as **Anyone with the link**."}
+      - {name: semester, label: Semester, type: string, description: "For example: Spring 2027"}
+  extravideos:
+    type: object
+    label: Videos not in a concert
+    description: Videos from a concert appear here by themselves once the concert lists this piece. Use this only for other videos.
+    list:
+      collapsible: {collapsed: true, summary: "{fields.title}"}
+    fields:
+      - {name: title, label: Title, type: string, required: true}
+      - {name: video, label: YouTube link, type: string, required: true}
+      - {name: when, label: Year or semester, type: string}
+      - {name: no_embed, label: Only plays on YouTube, type: boolean, description: "Turn on if YouTube says the video cannot be played on other sites."}
+content:
+  - name: songs
+    label: Songs and compositions
+    type: collection
+    path: _songs
+    filename: {template: "{primary}.md", field: false}
+    subfolders: false
+    create: {label: Add a song}
+    view: {fields: [title, kind, taal], primary: title, sort: [title, kind], search: [title, also_spelled, composer], default: {sort: title, order: asc}}
+    fields:
+      - {name: title, label: Title, type: string, required: true}
+      - {name: also_spelled, label: Other spellings, type: string, description: Helps people find it in search.}
+      - {name: kind, label: Type, type: select, required: true, options: {values: [Bandish, Rabindrasangeet, Brahmasangeet, Bhajan, Sanskrit verse, Nazrulgeeti, Folk song, Film song, Other song, Tabla]}}
+      - {name: raga, label: Raga, type: reference, description: Choosing a raga adds this piece to that raga's page., options: {collection: ragas, value: "{basename}", label: "{fields.title}", search: fields.title}}
+      - {name: taal, label: Taal, type: string}
+      - {name: composer, label: Composer or source, type: string}
+      - {name: language, label: Language, type: string}
+      - {name: files, component: resources}
+      - {name: body, label: Lyrics and notes on the page, type: text, description: "Optional. Each new line stays a new line. Start a heading with ## and a space."}
+      - {name: extra_videos, component: extravideos}
+  - name: ragas
+    label: Ragas
+    type: collection
+    path: _ragas
+    filename: {template: "{primary}.md", field: false}
+    subfolders: false
+    create: {label: Add a raga}
+    view: {fields: [title, thaat, time], primary: title, sort: [title, time], search: [title, also_spelled, thaat], default: {sort: title, order: asc}}
+    fields:
+      - {name: title, label: Name, type: string, required: true, description: "Without the word Raga, for example: Yaman"}
+      - {name: also_spelled, label: Other spellings, type: string}
+      - {name: thaat, label: Thaat, type: string}
+      - {name: time, label: Time of day or season, type: select, description: Places the raga on the home page. Leave empty to keep it off the chart., options: {values: [Early morning, Morning, Midday, Late afternoon, Early evening, Evening, Late evening, Late night, Midnight, Spring, Rainy season]}}
+      - name: notes
+        label: Notes lit on the keyboard
+        type: select
+        description: Lower case is komal, except ma, which is shuddha. Ma is tivra.
+        options: {multiple: true, values: [Sa, ri, Re, ga, Ga, ma, Ma, Pa, da, Dha, ni, Ni]}
+      - {name: vadi, label: Vadi, type: select, options: {values: [Sa, ri, Re, ga, Ga, ma, Ma, Pa, da, Dha, ni, Ni]}}
+      - {name: samvadi, label: Samvadi, type: select, options: {values: [Sa, ri, Re, ga, Ga, ma, Ma, Pa, da, Dha, ni, Ni]}}
+      - {name: arohan, label: Arohan, type: string}
+      - {name: avrohan, label: Avrohan, type: string}
+      - {name: files, component: resources}
+      - {name: body, label: More about this raga, type: text}
+      - {name: extra_videos, component: extravideos}
+  - name: concerts
+    label: Concerts
+    type: collection
+    path: _concerts
+    filename: {template: "{primary}.md", field: false}
+    subfolders: false
+    create: {label: Add a concert}
+    view: {fields: [title, sort_date], primary: title, sort: [title, sort_date], search: [title], default: {sort: sort_date, order: desc}}
+    fields:
+      - {name: title, label: Semester, type: string, required: true, description: "For example: Spring 2027"}
+      - {name: sort_date, label: Date for ordering, type: date, required: true, description: The newest concert appears on the home page. An approximate date is fine; it is not shown.}
+      - {name: details, label: Date and place shown on the page, type: string}
+      - {name: main_video, label: Main YouTube link, type: string}
+      - name: program
+        label: Program
+        type: object
+        list:
+          collapsible: {collapsed: true, summary: "{fields.title}"}
+        fields:
+          - {name: title, label: Title, type: string, required: true}
+          - {name: video, label: YouTube link, type: string}
+          - {name: songs, label: Song pages, type: reference, description: The video then appears on these song pages and on their raga pages., options: {collection: songs, multiple: true, value: "{basename}", label: "{fields.title}", search: fields.title}}
+          - {name: ragas, label: Raga pages, type: reference, description: Only needed when no song page is chosen., options: {collection: ragas, multiple: true, value: "{basename}", label: "{fields.title}", search: fields.title}}
+          - {name: no_embed, label: Only plays on YouTube, type: boolean, description: "Turn on if YouTube says the video cannot be played on other sites."}
+      - {name: body, label: More about this concert, type: text}
+  - name: settings
+    label: Site name and class details
+    type: file
+    path: _data/settings.yml
+    fields:
+      - {name: site_name, label: Site name, type: string, required: true}
+      - {name: home_heading, label: Home page heading, type: string}
+      - {name: class_heading, label: Class heading, type: string}
+      - {name: class_text, label: Class times and place, type: text}
+      - {name: register_link, label: Registration link, type: string}
+      - {name: footer_text, label: Footer text, type: text}
+  - name: practice
+    label: Practice page
+    type: file
+    path: pages/practice.md
+    fields:
+      - {name: title, label: Title, type: string, required: true}
+      - {name: body, label: Introduction, type: text}
+      - {name: files, component: resources}
+      - name: videos
+        label: Tabla lessons
+        type: object
+        list:
+          collapsible: {collapsed: true, summary: "{fields.title}"}
+        fields:
+          - {name: title, label: Title, type: string, required: true}
+          - {name: video, label: YouTube link, type: string, required: true}
+  - name: classes
+    label: Classes page
+    type: file
+    path: pages/classes.md
+    fields:
+      - {name: title, label: Title, type: string, required: true}
+      - {name: body, label: Page text, type: rich-text}
+  - name: about
+    label: About page
+    type: file
+    path: pages/about.md
+    fields:
+      - {name: title, label: Title, type: string, required: true}
+      - {name: body, label: Page text, type: rich-text}

@@ -1,0 +1,7 @@
+---
+layout: default
+title: Ragas
+permalink: /ragas/
+---
+{% assign ragas = site.ragas | sort: 'title' %}<article class="page"><h1>Ragas</h1><p>Each raga has one page with its notes, every composition taught in it, and performances from different semesters.</p>
+<ul class="index">{% for r in ragas %}<li><a href="{{ r.url | relative_url }}">{{ r.title | escape }}</a>{% if r.time and r.time != '' %} ({{ r.time | downcase }}){% endif %}</li>{% endfor %}</ul></article>

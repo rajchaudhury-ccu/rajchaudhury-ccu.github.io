@@ -1,0 +1,4 @@
+---
+permalink: "/audio/"
+to: "/songs/"
+---

@@ -1,0 +1,12 @@
+# Where each time of day appears on the home page, and how the raga page says it.
+- {name: Early morning, band: dawn, phrase: It is performed in the early morning.}
+- {name: Morning, band: dawn, phrase: It is performed in the morning.}
+- {name: Midday, band: noon, phrase: It is performed at midday.}
+- {name: Late afternoon, band: noon, phrase: It is performed in the late afternoon.}
+- {name: Early evening, band: dusk, phrase: It is performed in the early evening.}
+- {name: Evening, band: dusk, phrase: It is performed in the evening.}
+- {name: Late evening, band: late, phrase: It is performed in the late evening.}
+- {name: Late night, band: deep, phrase: It is performed late at night.}
+- {name: Midnight, band: deep, phrase: It is performed at midnight.}
+- {name: Spring, band: spring, phrase: It is a raga of spring.}
+- {name: Rainy season, band: rain, phrase: It is a raga of the rainy season.}

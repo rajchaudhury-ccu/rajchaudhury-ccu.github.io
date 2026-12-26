@@ -1,0 +1,21 @@
+---
+title: "Dako More Aaji E Nishithe"
+kind: "Rabindrasangeet"
+raga: "paraj"
+taal: "Teentaal"
+composer: "Rabindranath Tagore"
+language: "Bengali"
+files:
+  - name: "Dakoh Moreh Aaji Lyrics"
+    kind: "Notes"
+    link: "https://drive.google.com/file/d/114GrK6mgRZaRcSaaK8V7S0Fp36ESPDzh/view?usp=drive_web"
+    semester: "Fall 2022"
+  - name: "Raag Paraj bandishes"
+    kind: "Notes"
+    link: "https://drive.google.com/file/d/1D9K5NxLKC8kMb4XCB3AdaejDm6F0r_H8/view?usp=drive_web"
+    semester: "Fall 2022"
+  - name: "Dako Moreh aaji - Raga Paraj"
+    kind: "Audio"
+    link: "https://drive.google.com/file/d/1bULYIXiYIBE9B3mE2xtOJ3wNhXcxiDOT/view?usp=drive_web"
+    semester: "Fall 2022"
+---

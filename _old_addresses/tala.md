@@ -1,0 +1,4 @@
+---
+permalink: "/tala/"
+to: "/practice/"
+---

@@ -1,0 +1,25 @@
+---
+title: "Darbari Kanada"
+notes:
+  - "Sa"
+  - "Re"
+  - "ga"
+  - "ma"
+  - "Pa"
+  - "da"
+  - "ni"
+vadi: "ga"
+samvadi: "da"
+arohan: "Sa Re ga, ga ma Pa da ni Sá"
+avrohan: "Sá da ni Pa ma Pa ga ma Re Sa"
+files:
+  - name: "Darbari Kanada (scan)"
+    kind: "Notes"
+    file: "/wp-content/uploads/2014/08/darbari-kanada.jpg"
+  - name: "Raga darbari kanada"
+    kind: "Notes"
+    file: "/wp-content/uploads/2014/06/raga-darbari-kanada.pdf"
+  - name: "Aime little lunch music spring 2014 darbari kanada"
+    kind: "Audio"
+    file: "/wp-content/uploads/2014/07/aime-little-lunch-music-spring-2014-darbari-kanada.m4a"
+---

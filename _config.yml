@@ -1,0 +1,25 @@
+# Site settings used by GitHub Pages. You should not need to change this file.
+# Everything you edit day to day is in Pages CMS (see START HERE).
+title: Sangeet
+description: Ragas, songs and concerts of the South Alabama Indian Music Ensemble
+lang: en
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: true
+plugins: [jekyll-sitemap]
+exclude: [README.md, Gemfile, Gemfile.lock]
+collections:
+  ragas: {output: true, permalink: "/ragas/:name/"}
+  songs: {output: true, permalink: "/songs/:name/"}
+  concerts: {output: true, permalink: "/concerts/:name/"}
+  old_addresses: {output: true}
+defaults:
+  - {scope: {path: "", type: ragas}, values: {layout: raga}}
+  - {scope: {path: "", type: songs}, values: {layout: song}}
+  - {scope: {path: "", type: concerts}, values: {layout: concert}}
+  - {scope: {path: "", type: old_addresses}, values: {layout: moved, sitemap: false}}
+  - {scope: {path: "wp-content"}, values: {sitemap: false}}
+  - {scope: {path: "pages/practice.md"}, values: {layout: practice, permalink: /practice/}}
+  - {scope: {path: "pages/classes.md"}, values: {layout: page, permalink: /classes/}}
+  - {scope: {path: "pages/about.md"}, values: {layout: page, permalink: /about/}}

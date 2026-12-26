@@ -1,0 +1,28 @@
+---
+title: "Megh Malhar"
+also_spelled: "Megh"
+thaat: "Kafi"
+time: "Rainy season"
+notes:
+  - "Sa"
+  - "Re"
+  - "ma"
+  - "Pa"
+  - "ni"
+vadi: "Re"
+samvadi: "Pa"
+arohan: "ni Sa Re ma Pa ni Sá"
+avrohan: "Sá ni Pa, ma Re, ma Re, ni Sa"
+files:
+  - name: "Raga Megh (scan)"
+    kind: "Notes"
+    file: "/wp-content/uploads/2014/08/raga-megh.jpg"
+  - name: "Raga Megh Malhar Sargamgeet"
+    kind: "Notes"
+    link: "https://drive.google.com/file/d/1_J33ECzuwLStGRwOTABdMIc4chRtnD3l/view?usp=drive_web"
+    semester: "Fall 2021"
+  - name: "Megh Malhar Sargamgeet"
+    kind: "Audio"
+    link: "https://drive.google.com/file/d/1jv-PhTw3o2YvuJRrrHy52I8DkOpC_ufZ/view?usp=drive_web"
+    semester: "Fall 2021"
+---

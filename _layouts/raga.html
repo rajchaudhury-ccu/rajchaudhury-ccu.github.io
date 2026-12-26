@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{% assign me = page.url | split: '/' | last %}{% assign songs = site.songs | where: 'raga', me | sort: 'title' %}{% if page.time and page.time != '' %}{% assign t = site.data.times | where: 'name', page.time | first %}{% endif %}
+<article class="page"><h1>Raga {{ page.title | escape }}</h1>
+{% capture intro %}{% if page.thaat and page.thaat != '' %}Raga {{ page.title }} belongs to {{ page.thaat }} thaat. {% endif %}{{ t.phrase }}{% if page.also_spelled and page.also_spelled != '' %} Also spelled {{ page.also_spelled }}.{% endif %}{% endcapture %}{% assign intro = intro | strip %}{% if intro != '' %}<p>{{ intro }}</p>{% endif %}
+{% if page.notes and page.notes.size > 0 %}{% assign keys = 'Sa,ri,Re,ga,Ga,ma,Ma,Pa,da,Dha,ni,Ni' | split: ',' %}
+<ul class="harmonium" aria-label="Notes of Raga {{ page.title | escape }}">{% for k in keys %}<li{% if k == page.vadi %} class="on vadi"{% elsif page.notes contains k %} class="on"{% endif %}>{% if k == page.vadi %}<strong>{{ k }}</strong><span class="vh"> (vadi)</span>{% elsif page.notes contains k %}<strong>{{ k }}</strong>{% else %}<span aria-hidden="true">{{ k }}</span>{% endif %}</li>{% endfor %}</ul>
+<p>Colored keys are the notes of this raga.{% if page.vadi and page.vadi != '' %} The pink key is the vadi, its most important note.{% endif %}</p>{% endif %}
+{% if page.arohan and page.arohan != '' or page.avrohan and page.avrohan != '' or page.vadi and page.vadi != '' %}<table class="facts"><tbody>
+{% if page.arohan and page.arohan != '' %}<tr><th scope="row">Arohan</th><td>{{ page.arohan }}</td></tr>{% endif %}
+{% if page.avrohan and page.avrohan != '' %}<tr><th scope="row">Avrohan</th><td>{{ page.avrohan }}</td></tr>{% endif %}
+{% if page.vadi and page.vadi != '' %}<tr><th scope="row">Vadi{% if page.samvadi and page.samvadi != '' %}, samvadi{% endif %}</th><td>{{ page.vadi }}{% if page.samvadi and page.samvadi != '' %}, {{ page.samvadi }}{% endif %}</td></tr>{% endif %}
+{% if page.thaat and page.thaat != '' %}<tr><th scope="row">Thaat</th><td>{{ page.thaat }}</td></tr>{% endif %}
+{% if page.time and page.time != '' %}<tr><th scope="row">Time</th><td>{{ page.time }}</td></tr>{% endif %}
+</tbody></table>{% endif %}
+{{ content }}
+{% if songs.size > 0 %}<h2>Compositions and songs</h2><ul class="plain">{% for s in songs %}<li><a href="{{ s.url | relative_url }}">{{ s.title | escape }}</a> ({{ s.kind }}{% if s.taal and s.taal != '' %}, {{ s.taal }}{% endif %})</li>{% endfor %}</ul>{% endif %}
+{% include files.html list=page.files %}
+{% capture want %}~{% for s in songs %}{{ s.url | split: '/' | last }}~{% endfor %}{% endcapture %}{% capture want2 %}{{ want | replace: '~', '~~' }}{% endcapture %}{% assign own = site.ragas | where: 'url', page.url %}
+{% include performances.html want=want2 raga=me own=own others=songs %}
+</article>

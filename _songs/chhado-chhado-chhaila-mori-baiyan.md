@@ -1,0 +1,21 @@
+---
+title: "Chhado Chhado Chhaila Mori Baiyan"
+kind: "Bandish"
+raga: "kafi"
+taal: "Teentaal"
+composer: "Traditional"
+language: "Hindi"
+files:
+  - name: "Chado Chado Kafi Notation"
+    kind: "Notes"
+    link: "https://docs.google.com/document/d/1arILJOjcQMtdIw5PLzIpn1LC9AlZbtET5ndGtG3zGgU/edit?usp=drive_web"
+    semester: "Spring 2026"
+  - name: "Raga Kafi Ccharo Ccharo Lyrics updated"
+    kind: "Notes"
+    link: "https://docs.google.com/document/d/10mohQW9qPJLTndx8I2tqL8dFLL7rkl1bbLzQrFp1QS0/edit?usp=drive_web"
+    semester: "Spring 2026"
+  - name: "Raga Kafi Chaado Chaado Taans"
+    kind: "Audio"
+    link: "https://drive.google.com/file/d/1v7r4opt89fa5ev7GjGDbRBd93iFxzttG/view?usp=drive_web"
+    semester: "Spring 2026"
+---

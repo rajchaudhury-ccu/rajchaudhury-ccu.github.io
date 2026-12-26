@@ -1,0 +1,21 @@
+---
+title: "Eri Aali Piya Bina"
+kind: "Bandish"
+raga: "yaman"
+taal: "Teentaal"
+composer: "Traditional"
+language: "Hindi"
+files:
+  - name: "Raga Yaman Sargam+Bandish"
+    kind: "Notes"
+    link: "https://drive.google.com/file/d/1xDAV73tKvaO1WpN82gbvUV7gePC7NzvW/view?usp=drive_web"
+    semester: "Fall 2026"
+  - name: "Eri Aali Piya Bina Yaman"
+    kind: "Audio"
+    link: "https://drive.google.com/file/d/1Gl1g_bofZOYLHE7oIJL7RvOGyC1b4dSi/view?usp=drive_web"
+    semester: "Fall 2026"
+  - name: "Eri aali with taan 125 bpm"
+    kind: "Audio"
+    link: "https://drive.google.com/file/d/1b65RtSPDWyqBOGKG8vYQPrcnMS09gPxg/view?usp=drive_web"
+    semester: "Fall 2026"
+---

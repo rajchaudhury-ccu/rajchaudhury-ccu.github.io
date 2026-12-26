@@ -1,0 +1,25 @@
+---
+title: "Ahir Bhairav"
+time: "Early morning"
+notes:
+  - "Sa"
+  - "ri"
+  - "Ga"
+  - "ma"
+  - "Pa"
+  - "Dha"
+  - "ni"
+vadi: "ma"
+samvadi: "Sa"
+arohan: "Sa ri Ga ma Pa Dha ni Sá"
+avrohan: "Sá ni Dha Pa ma Ga ri Sa"
+files:
+  - name: "Ahir Bhairav Palta Exercises Fall2025"
+    kind: "Notes"
+    link: "https://drive.google.com/file/d/18mpcGpEWSGzIqWKMmQp-ziUgEZKIzUmR/view?usp=drive_web"
+    semester: "Fall 2025"
+  - name: "Raga Ahir Bhairav Paltas"
+    kind: "Audio"
+    link: "https://drive.google.com/file/d/19nSY7Mdf_L0utbm4oKw842G_HIfQxqdE/view?usp=drive_web"
+    semester: "Fall 2025"
+---

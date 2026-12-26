@@ -1,0 +1,21 @@
+---
+title: "Satya Mangala Premomoyo Tumi"
+kind: "Rabindrasangeet"
+raga: "yaman"
+taal: "Rupak"
+composer: "Rabindranath Tagore"
+language: "Bengali"
+files:
+  - name: "Songs in Raga Yaman-Kalyan"
+    kind: "Notes"
+    link: "https://drive.google.com/file/d/17ZjVUpJNSp19pJXw7UWGSIliInFmVqci/view?usp=drive_web"
+    semester: "Spring 2023"
+  - name: "Satya Mangala ALL B Flat"
+    kind: "Audio"
+    link: "https://drive.google.com/file/d/1GPsxwi9atPsmqKjNEi4slIjqgzQQDn4k/view?usp=drive_web"
+    semester: "Spring 2023"
+  - name: "Sotyo Mongalo 2023 long"
+    kind: "Audio"
+    link: "https://drive.google.com/file/d/1Y6-HPOLlRgpScYKMRvJzA6WQiRwTQZuo/view?usp=drive_web"
+    semester: "Spring 2023"
+---

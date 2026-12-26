@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% assign me = page.url | split: '/' | last %}{% capture ru %}/ragas/{{ page.raga }}/{% endcapture %}{% assign r = site.ragas | where: 'url', ru | first %}
+<article class="page"><h1>{{ page.title | escape }}</h1>
+<table class="facts"><tbody>
+{% if page.kind %}<tr><th scope="row">Type</th><td>{{ page.kind }}</td></tr>{% endif %}
+{% if r %}<tr><th scope="row">Raga</th><td><a href="{{ r.url | relative_url }}">Raga {{ r.title | escape }}</a></td></tr>{% endif %}
+{% if page.taal and page.taal != '' %}<tr><th scope="row">Taal</th><td>{{ page.taal | escape }}</td></tr>{% endif %}
+{% if page.composer and page.composer != '' %}<tr><th scope="row">Composer or source</th><td>{{ page.composer | escape }}</td></tr>{% endif %}
+{% if page.language and page.language != '' %}<tr><th scope="row">Language</th><td>{{ page.language | escape }}</td></tr>{% endif %}
+{% if page.also_spelled and page.also_spelled != '' %}<tr><th scope="row">Also spelled</th><td>{{ page.also_spelled | escape }}</td></tr>{% endif %}
+</tbody></table>
+{{ content }}
+{% assign body = content | strip %}{% if page.files and page.files.size > 0 %}{% include files.html list=page.files %}{% elsif body == '' %}<p>Notes for this piece have not been posted yet.</p>{% endif %}
+{% capture want %}~{{ me }}~{% endcapture %}{% assign own = site.songs | where: 'url', page.url %}
+{% include performances.html want=want own=own %}
+</article>

@@ -1,0 +1,21 @@
+---
+title: "Bhor Bhai Tori Baat"
+kind: "Bandish"
+raga: "gurjari-todi"
+taal: "Teentaal"
+composer: "Bade Ghulam Ali Khan (per notes)"
+language: "Hindi"
+files:
+  - name: "Raga Gurjari Todi bandish"
+    kind: "Notes"
+    link: "https://drive.google.com/file/d/1-P6bT51uC9xGvazMh481U0O-_56zJJ8N/view?usp=drive_web"
+    semester: "Fall 2026"
+  - name: "Bhor Bhayi Asthayi Antara"
+    kind: "Audio"
+    link: "https://drive.google.com/file/d/1Rz2bvegN048K-KRwi10hSJuNco7b_E2o/view?usp=drive_web"
+    semester: "Fall 2026"
+  - name: "Sargam Gurjari Todi Bhor Bhai"
+    kind: "Audio"
+    link: "https://drive.google.com/file/d/13pCNv7GVdbozeU0S65sNISrt0JJTWAp4/view?usp=drive_web"
+    semester: "Fall 2026"
+---

@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="page"><h1>{{ page.title | escape }}</h1>
+{% if page.details and page.details != '' %}<p>{{ page.details | escape }}</p>{% endif %}
+{% assign vids = page.program | where_exp: 'i', 'i.video' %}{% if vids.size > 0 %}<p>Titles link to the video. “Notes” opens the learning page.</p>{% elsif page.main_video == nil or page.main_video == '' %}<p>Video of this concert is not on YouTube yet.</p>{% endif %}
+{% if page.main_video and page.main_video != '' %}{% include main-video.html concert=page %}{% endif %}
+{{ content }}
+<ul class="resources">{% for i in page.program %}<li>{% if i.video and i.video != '' %}<a href="{{ i.video | escape }}">{{ i.title | escape }}</a>{% else %}<strong>{{ i.title | escape }}</strong>{% endif %}{% capture links %}{% for s in i.songs %}{% capture u %}/songs/{{ s }}/{% endcapture %}{% assign d = site.songs | where: 'url', u | first %}{% if d %}<a href="{{ d.url | relative_url }}">Notes{% if i.songs.size > 1 %}: {{ d.title | escape }}{% endif %}</a> {% endif %}{% endfor %}{% for s in i.ragas %}{% capture u %}/ragas/{{ s }}/{% endcapture %}{% assign d = site.ragas | where: 'url', u | first %}{% if d %}<a href="{{ d.url | relative_url }}">Raga {{ d.title | escape }}</a> {% endif %}{% endfor %}{% endcapture %}{% if links != '' %}<span class="more">{{ links }}</span>{% endif %}</li>{% endfor %}</ul>
+</article>

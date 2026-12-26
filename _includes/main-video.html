@@ -1,0 +1,1 @@
+{%- assign mt = include.concert.title -%}{%- capture mid -%}{% include ytid.html link=include.concert.main_video %}{%- endcapture -%}{%- for i in include.concert.program -%}{%- if i.video contains mid -%}{%- assign mt = i.title -%}{%- break -%}{%- endif -%}{%- endfor -%}{% include video.html link=include.concert.main_video title=mt %}

@@ -1,0 +1,6 @@
+{%- if include.list and include.list.size > 0 -%}
+<h2>Notes and practice recordings</h2>
+<ul class="resources">{% for f in include.list %}{% assign href = f.link %}{% if f.file and f.file != '' %}{% assign href = f.file | relative_url %}{% endif %}{% assign low = href | downcase %}
+<li>{% if href and href != '' %}<a href="{{ href | escape }}">{{ f.name | default: 'File' | escape }}</a>{% else %}{{ f.name | escape }}{% endif %} ({{ f.kind | default: 'Notes' | downcase }}{% if f.semester and f.semester != '' %}, {{ f.semester }}{% endif %}){% if f.kind == 'Audio' and f.file and f.file != '' %}<audio controls preload="none" src="{{ href | escape }}" aria-label="{{ f.name | escape }}"></audio>{% endif %}</li>{% endfor %}
+</ul>
+{%- endif -%}

@@ -1,0 +1,26 @@
+---
+title: "Kedar"
+thaat: "Kalyan"
+time: "Evening"
+notes:
+  - "Sa"
+  - "Re"
+  - "Ga"
+  - "ma"
+  - "Ma"
+  - "Pa"
+  - "Dha"
+  - "Ni"
+vadi: "ma"
+samvadi: "Sa"
+arohan: "Sa ma, ma Pa, Dha Pa, Ni Dha Sá"
+avrohan: "Sá Ni Dha Pa, Ma Pa, Dha Pa ma, (Ga) ma Re Sa"
+files:
+  - name: "Alap bandish"
+    kind: "Notes"
+    file: "/wp-content/uploads/2015/11/alap_bandish.pdf"
+  - name: "Raga Kedar Intro Sargamgeet"
+    kind: "Audio"
+    link: "https://drive.google.com/file/d/1FfBAnKEyMcTh9PHX47g0ofuB0ZKG0qo8/view?usp=drive_web"
+    semester: "Fall 2021"
+---

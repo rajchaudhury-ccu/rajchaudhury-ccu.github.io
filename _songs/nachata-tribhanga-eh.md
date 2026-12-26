@@ -1,0 +1,20 @@
+---
+title: "Nachata Tribhanga Eh"
+kind: "Bandish"
+raga: "bhimpalasi"
+taal: "Rupak / Tewra"
+composer: "Traditional dhrupad"
+files:
+  - name: "Nachata Tribhanga -Dhrupad updated"
+    kind: "Notes"
+    link: "https://drive.google.com/file/d/1u314rfE7JGHaBB1-7vhbpG4hJ2Dm-HwD/view?usp=drive_web"
+    semester: "Fall 2026"
+  - name: "Raga Bhimpalasi Dhrupad 2025"
+    kind: "Notes"
+    link: "https://drive.google.com/file/d/1maSK7jV9nLAsKXB9ViyO7xRreEn9Zc-l/view?usp=drive_web"
+    semester: "Spring 2025"
+  - name: "Nachata Tribhanga 120bpm"
+    kind: "Audio"
+    link: "https://drive.google.com/file/d/1HgHLnG_07Jxpn-HDqOsjsgfXccUpGyCX/view?usp=drive_web"
+    semester: "Fall 2026"
+---

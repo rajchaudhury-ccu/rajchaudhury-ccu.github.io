@@ -1,0 +1,23 @@
+---
+title: "Raghupati Raghava Raja Ram"
+kind: "Bhajan"
+taal: "Keherva"
+composer: "Traditional"
+language: "Hindi"
+files:
+  - name: "Raghupati (scan) 1"
+    kind: "Notes"
+    file: "/wp-content/uploads/2014/08/raghupati-lyrics.jpg"
+  - name: "Raghupati (scan) 2"
+    kind: "Notes"
+    file: "/wp-content/uploads/2014/08/raghupati-sargam.jpg"
+  - name: "Raghupati ragav raja ram"
+    kind: "Notes"
+    file: "/wp-content/uploads/2014/07/raghupati-ragav-raja-ram.pdf"
+  - name: "Raghupati raghaba raja ram"
+    kind: "Notes"
+    file: "/wp-content/uploads/2013/02/raghupati-raghaba-raja-ram.pdf"
+  - name: "Raghupati swaralipi"
+    kind: "Notes"
+    file: "/wp-content/uploads/2016/02/raghupati_swaralipi.pdf"
+---
