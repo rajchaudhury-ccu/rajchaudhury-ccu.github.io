@@ -7,7 +7,7 @@ program:
     video: "https://youtu.be/Sk6w9HdFIys"
     songs:
       - "aji-boshonto-jagroto-dwarey"
-  - title: "Eri Ma Saba Bana + Orey Bhai Phagun (Paraj/Basant)"
+  - title: "Eri Ma Saba Bana + Orey Bhai Phagun (Paraj-Bahar/Basant)"
     video: "https://youtu.be/Sk6w9HdFIys"
     songs:
       - "eri-ma-saba-bana-ambuwa"
