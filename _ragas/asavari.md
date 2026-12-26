@@ -18,12 +18,12 @@ avrohan: "Sá ni da Pa ma ga Re Sa"
 files:
   - name: "Raga asavari"
     kind: "Notes"
-    file: "/wp-content/uploads/2014/08/raga-asavari.pdf"
+    link: "/wp-content/uploads/2014/08/raga-asavari.pdf"
   - name: "Raga Asavari (scan) 1"
     kind: "Notes"
-    file: "/wp-content/uploads/2014/08/asavari-raag.jpg"
+    link: "/wp-content/uploads/2014/08/asavari-raag.jpg"
   - name: "Raga Asavari (scan) 2"
     kind: "Notes"
-    file: "/wp-content/uploads/2014/08/asavari-taans.jpg"
+    link: "/wp-content/uploads/2014/08/asavari-taans.jpg"
 ---
 There are famous bandishes in this raga. We performed the sargamgeet.

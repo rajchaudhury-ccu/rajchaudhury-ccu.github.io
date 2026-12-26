@@ -6,5 +6,5 @@ composer: "From Bhatkhande"
 files:
   - name: "Ragayaman bhatkhande"
     kind: "Notes"
-    file: "/wp-content/uploads/2012/07/ragayaman_bhatkhande.pdf"
+    link: "/wp-content/uploads/2012/07/ragayaman_bhatkhande.pdf"
 ---

@@ -15,7 +15,7 @@ avrohan: "Sá ni da ma ga ma ga Sa"
 files:
   - name: "Raga malkauns"
     kind: "Notes"
-    file: "/wp-content/uploads/2014/08/raga-malkauns.pdf"
+    link: "/wp-content/uploads/2014/08/raga-malkauns.pdf"
   - name: "Malkauns Palta Sa Saga Sa"
     kind: "Audio"
     link: "https://drive.google.com/file/d/1mJjjliHdoUtpxlIo6-1mF7WgKUOqh_F0/view?usp=drive_web"

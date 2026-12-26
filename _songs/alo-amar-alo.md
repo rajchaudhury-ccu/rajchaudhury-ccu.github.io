@@ -7,5 +7,5 @@ language: "Bengali"
 files:
   - name: "Aaloaamaraalo 3"
     kind: "Notes"
-    file: "/wp-content/uploads/2015/03/aaloaamaraalo-3.pdf"
+    link: "/wp-content/uploads/2015/03/aaloaamaraalo-3.pdf"
 ---

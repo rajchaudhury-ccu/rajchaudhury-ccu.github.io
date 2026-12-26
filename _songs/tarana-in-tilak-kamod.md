@@ -9,5 +9,5 @@ files:
     semester: "Spring 2023"
   - name: "Tilakkamod tarana"
     kind: "Notes"
-    file: "/wp-content/uploads/2015/02/tilakkamod_tarana.pdf"
+    link: "/wp-content/uploads/2015/02/tilakkamod_tarana.pdf"
 ---

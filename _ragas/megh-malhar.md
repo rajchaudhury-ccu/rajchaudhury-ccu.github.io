@@ -16,7 +16,7 @@ avrohan: "Sá ni Pa, ma Re, ma Re, ni Sa"
 files:
   - name: "Raga Megh (scan)"
     kind: "Notes"
-    file: "/wp-content/uploads/2014/08/raga-megh.jpg"
+    link: "/wp-content/uploads/2014/08/raga-megh.jpg"
   - name: "Raga Megh Malhar Sargamgeet"
     kind: "Notes"
     link: "https://drive.google.com/file/d/1_J33ECzuwLStGRwOTABdMIc4chRtnD3l/view?usp=drive_web"

@@ -8,5 +8,5 @@ language: "Bengali"
 files:
   - name: "Dhwanilo aawhan"
     kind: "Notes"
-    file: "/wp-content/uploads/2014/08/dhwanilo-aawhan.pdf"
+    link: "/wp-content/uploads/2014/08/dhwanilo-aawhan.pdf"
 ---

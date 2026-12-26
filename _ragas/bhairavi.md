@@ -17,5 +17,5 @@ avrohan: "Sá ni da Pa ma ga ri Sa"
 files:
   - name: "Raga bhairavi"
     kind: "Notes"
-    file: "/wp-content/uploads/2014/08/raga-bhairavi.pdf"
+    link: "/wp-content/uploads/2014/08/raga-bhairavi.pdf"
 ---

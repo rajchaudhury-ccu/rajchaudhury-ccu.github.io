@@ -8,7 +8,7 @@ language: "Bengali"
 files:
   - name: "Mahabishwe mahakase"
     kind: "Notes"
-    file: "/wp-content/uploads/2014/08/mahabishwe-mahakase.pdf"
+    link: "/wp-content/uploads/2014/08/mahabishwe-mahakase.pdf"
 extra_videos:
   - title: "Yaman and Mahabishwe"
     video: "https://youtu.be/rTXFIkffvsg"

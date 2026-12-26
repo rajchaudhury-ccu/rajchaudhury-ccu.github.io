@@ -19,6 +19,7 @@ avrohan: Sá ni Pa, ma Pa ga, ma Re Sa
 files:
   - name: Bahar notes
     kind: Notes
+    link: /wp-content/uploads/2015/02/bahar_notes.pdf
   - name: Raga Ba Har Notes
     kind: Notes
     link: https://drive.google.com/file/d/18t_87p4Om6Zrpg0oFeQ1jQjKO97S2Pra/view?usp=drive_web

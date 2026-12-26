@@ -17,5 +17,5 @@ avrohan: "Sá ni Dha Pa, Dha ma Ga Re, Ga Ni Sa"
 files:
   - name: "Bandish alap taans"
     kind: "Notes"
-    file: "/wp-content/uploads/2015/11/bandish_alap_taans.pdf"
+    link: "/wp-content/uploads/2015/11/bandish_alap_taans.pdf"
 ---

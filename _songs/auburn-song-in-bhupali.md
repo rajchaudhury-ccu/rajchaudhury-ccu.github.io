@@ -7,5 +7,5 @@ language: "English"
 files:
   - name: "Bhupali auburn"
     kind: "Notes"
-    file: "/wp-content/uploads/2014/04/bhupali_auburn.pdf"
+    link: "/wp-content/uploads/2014/04/bhupali_auburn.pdf"
 ---

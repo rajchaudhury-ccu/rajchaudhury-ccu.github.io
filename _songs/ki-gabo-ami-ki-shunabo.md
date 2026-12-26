@@ -8,10 +8,10 @@ language: "Bengali"
 files:
   - name: "Ki gabo ami ki shunabo"
     kind: "Notes"
-    file: "/wp-content/uploads/2014/06/ki-gabo-ami-ki-shunabo.pdf"
+    link: "/wp-content/uploads/2014/06/ki-gabo-ami-ki-shunabo.pdf"
   - name: "Ki Gabo Ami Ki Shunabo (scan)"
     kind: "Notes"
-    file: "/wp-content/uploads/2014/08/ki-gabo-ami-ki-shunabo.jpg"
+    link: "/wp-content/uploads/2014/08/ki-gabo-ami-ki-shunabo.jpg"
 ---
 ## Lyrics and meaning
 

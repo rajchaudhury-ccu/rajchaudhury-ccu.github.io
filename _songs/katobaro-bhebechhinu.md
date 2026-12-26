@@ -7,7 +7,7 @@ language: "Bengali"
 files:
   - name: "Katobaro bhebechhinu"
     kind: "Notes"
-    file: "/wp-content/uploads/2015/09/katobaro-bhebechhinu.pdf"
+    link: "/wp-content/uploads/2015/09/katobaro-bhebechhinu.pdf"
   - name: "Katobaro Bhebecchinu"
     kind: "Audio"
     file: "/files/audio/KatobaroBhebecchinu.mp3"

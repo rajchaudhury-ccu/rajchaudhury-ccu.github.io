@@ -8,8 +8,8 @@ language: "Hindi"
 files:
   - name: "Humko man ki shakti dena"
     kind: "Notes"
-    file: "/wp-content/uploads/2015/09/humko-man-ki-shakti-dena.docx"
+    link: "/wp-content/uploads/2015/09/humko-man-ki-shakti-dena.docx"
   - name: "Humkomanki notation"
     kind: "Notes"
-    file: "/wp-content/uploads/2015/11/humkomanki_notation.pdf"
+    link: "/wp-content/uploads/2015/11/humkomanki_notation.pdf"
 ---

@@ -21,7 +21,7 @@ components:
       - {name: name, label: Name shown on the page, type: string, required: true}
       - {name: kind, label: Notes or audio, type: select, required: true, default: Notes, options: {values: [Notes, Audio]}}
       - {name: file, label: Upload a file, type: file, description: "Upload a PDF, picture or recording under 25 MB. Leave empty if you use a link instead.", options: {media: files}}
-      - {name: link, label: Or paste a link, type: string, description: "A Google Drive, YouTube or other web link. For Drive, share it as **Anyone with the link**."}
+      - {name: link, label: Or paste a link, type: string, description: "A Google Drive, YouTube or other web link. For Drive, share it as **Anyone with the link**. A link starting with /wp-content is a file from the old site: leave it as it is."}
       - {name: semester, label: Semester, type: string, description: "For example: Spring 2027"}
   extravideos:
     type: object

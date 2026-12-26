@@ -8,7 +8,7 @@ language: "Bengali"
 files:
   - name: "Aaji bohiche basantapaban"
     kind: "Notes"
-    file: "/wp-content/uploads/2014/08/aaji-bohiche-basantapaban.pdf"
+    link: "/wp-content/uploads/2014/08/aaji-bohiche-basantapaban.pdf"
 extra_videos:
   - title: "Raga Bahar Rabindrasangeet Aji Bohiccheh Basanta Pabana"
     video: "https://youtu.be/d-3dIBJJFno"

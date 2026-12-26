@@ -7,16 +7,16 @@ language: "Bengali"
 files:
   - name: "Shukno Patar (scan)"
     kind: "Notes"
-    file: "/wp-content/uploads/2014/08/shukno-patar.jpg"
+    link: "/wp-content/uploads/2014/08/shukno-patar.jpg"
   - name: "Shukno patar nupur paye"
     kind: "Notes"
-    file: "/wp-content/uploads/2014/08/shukno-patar-nupur-paye.pdf"
+    link: "/wp-content/uploads/2014/08/shukno-patar-nupur-paye.pdf"
   - name: "Shukno patar nupur payeh"
     kind: "Notes"
-    file: "/wp-content/uploads/2013/02/shukno-patar-nupur-payeh.pdf"
+    link: "/wp-content/uploads/2013/02/shukno-patar-nupur-payeh.pdf"
   - name: "Shukno1"
     kind: "Notes"
-    file: "/wp-content/uploads/2013/02/shukno1.pdf"
+    link: "/wp-content/uploads/2013/02/shukno1.pdf"
 ---
 ## Lyrics and meaning
 
