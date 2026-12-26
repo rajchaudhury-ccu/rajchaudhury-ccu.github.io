@@ -1,7 +1,7 @@
 ---
 title: "Eri Ma Saba Bana Ambuwa"
 kind: "Bandish"
-raga: "basant"
+raga: "paraj-bahar"
 taal: "Teentaal"
 composer: "Traditional dhrupad"
 files:

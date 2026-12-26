@@ -12,8 +12,6 @@ program:
     songs:
       - "eri-ma-saba-bana-ambuwa"
       - "orey-bhai-phagun-legeche"
-    ragas:
-      - "paraj"
   - title: "Drink to me only + Katobaro"
     video: "https://youtu.be/Sk6w9HdFIys"
     songs:
