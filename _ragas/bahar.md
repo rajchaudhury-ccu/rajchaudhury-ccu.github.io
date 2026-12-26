@@ -30,4 +30,4 @@ files:
     semester: Fall 2022
 extra_videos: []
 ---
-One of the all time beautiful spring time ragas. Evokes so many emotions. 
+One of the all time beautiful spring time ragas. Evokes so many emotions for the new (Bengali) year. 
