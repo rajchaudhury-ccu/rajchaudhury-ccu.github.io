@@ -21,5 +21,6 @@ defaults:
   - {scope: {path: "", type: old_addresses}, values: {layout: moved, sitemap: false}}
   - {scope: {path: "wp-content"}, values: {sitemap: false}}
   - {scope: {path: "pages/practice.md"}, values: {layout: practice, permalink: /practice/}}
+  - {scope: {path: "pages/this-semester.md"}, values: {layout: semester, permalink: /this-semester/}}
   - {scope: {path: "pages/classes.md"}, values: {layout: page, permalink: /classes/}}
   - {scope: {path: "pages/about.md"}, values: {layout: page, permalink: /about/}}

@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<article class="page semester"><h1>This semester: {{ page.title | escape }}</h1>
+{{ content }}
+{% if page.drive_link and page.drive_link != '' %}<p><a class="button" href="{{ page.drive_link | escape }}">Open the class folder on Google Drive</a></p>{% endif %}
+{% assign wanted = '~' %}{% capture pieces %}{% for p in page.pieces %}{% capture u %}/songs/{{ p.song }}/{% endcapture %}{% assign s = site.songs | where: 'url', u | first %}{% if s %}{% capture ru %}/ragas/{{ s.raga }}/{% endcapture %}{% assign r = site.ragas | where: 'url', ru | first %}{% if r %}{% capture wanted %}{{ wanted }}{{ r.url }}~{% endcapture %}{% endif %}
+<section><h3><a href="{{ s.url | relative_url }}">{{ s.title | escape }}</a></h3>
+<p>{% if r %}Raga <a href="{{ r.url | relative_url }}">{{ r.title | escape }}</a>{% if s.taal and s.taal != '' %}, {{ s.taal | escape }}{% endif %}{% else %}{{ s.kind }}{% if s.taal and s.taal != '' %}, {{ s.taal | escape }}{% endif %}{% endif %}</p>
+{% if p.note and p.note != '' %}<p>{{ p.note | escape | newline_to_br }}</p>{% endif %}
+{% include semester-files.html list=s.files %}</section>
+{% endif %}{% endfor %}{% endcapture %}
+{% for x in page.ragas %}{% capture wanted %}{{ wanted }}/ragas/{{ x }}/~{% endcapture %}{% endfor %}
+{% assign all = site.ragas | sort: 'title' %}{% capture rl %}{% for r in all %}{% capture k %}~{{ r.url }}~{% endcapture %}{% if wanted contains k %}<section><h3><a href="{{ r.url | relative_url }}">Raga {{ r.title | escape }}</a></h3>
+{% if r.arohan and r.arohan != '' %}<p>Arohan: {{ r.arohan | escape }}{% if r.avrohan and r.avrohan != '' %}<br>Avrohan: {{ r.avrohan | escape }}{% endif %}</p>{% endif %}
+{% include semester-files.html list=r.files %}</section>
+{% endif %}{% endfor %}{% endcapture %}
+{% assign t = pieces | strip %}{% if t != '' %}<h2>Pieces we are learning</h2>{{ pieces }}{% endif %}
+{% assign t = rl | strip %}{% if t != '' %}<h2>Ragas</h2>{{ rl }}{% endif %}
+{% assign pr = site.pages | where: 'url', '/practice/' | first %}{% capture pf %}{% include semester-files.html list=pr.files %}{% endcapture %}{% assign t = pf | strip %}
+<h2>Practice</h2>{{ t }}
+<p><a href="{{ '/practice/' | relative_url }}">All paltas and tabla lessons</a></p>
+</article>

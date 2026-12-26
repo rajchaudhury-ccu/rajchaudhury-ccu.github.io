@@ -131,6 +131,24 @@ content:
         fields:
           - {name: title, label: Title, type: string, required: true}
           - {name: video, label: YouTube link, type: string, required: true}
+  - name: semester
+    label: This semester
+    type: file
+    path: pages/this-semester.md
+    fields:
+      - {name: title, label: Semester, type: string, required: true, description: "For example: Spring 2027. Files marked with this same semester appear on the page by themselves."}
+      - {name: drive_link, label: Class Drive folder link, type: string}
+      - {name: body, label: Message to students, type: rich-text}
+      - name: pieces
+        label: Pieces
+        type: object
+        description: Drag to reorder. Each piece must already have a page under Songs and compositions.
+        list:
+          collapsible: {collapsed: true, summary: "{fields.song}"}
+        fields:
+          - {name: song, label: Song page, type: reference, required: true, options: {collection: songs, value: "{basename}", label: "{fields.title}", search: fields.title}}
+          - {name: note, label: Note to students, type: text, description: "Optional. For example: Learn the sthayi by February 8."}
+      - {name: ragas, label: Other ragas, type: reference, description: Ragas of the pieces above appear by themselves. Add others here., options: {collection: ragas, multiple: true, value: "{basename}", label: "{fields.title}", search: fields.title}}
   - name: classes
     label: Classes page
     type: file
