@@ -7,6 +7,7 @@
 - {name: Evening, band: dusk, phrase: It is performed in the evening.}
 - {name: Late evening, band: late, phrase: It is performed in the late evening.}
 - {name: Late night, band: deep, phrase: It is performed late at night.}
+- {name: Before dawn, band: deep, phrase: "It is performed late at night, before dawn."}
 - {name: Midnight, band: deep, phrase: It is performed at midnight.}
 - {name: Spring, band: spring, phrase: It is a raga of spring.}
 - {name: Rainy season, band: rain, phrase: It is a raga of the rainy season.}

@@ -66,7 +66,7 @@ content:
       - {name: title, label: Name, type: string, required: true, description: "Without the word Raga, for example: Yaman"}
       - {name: also_spelled, label: Other spellings, type: string}
       - {name: thaat, label: Thaat, type: string}
-      - {name: time, label: Time of day or season, type: select, description: Places the raga on the home page. Leave empty to keep it off the chart., options: {values: [Early morning, Morning, Midday, Late afternoon, Early evening, Evening, Late evening, Late night, Midnight, Spring, Rainy season]}}
+      - {name: time, label: Time of day or season, type: select, description: Places the raga on the home page. Leave empty to keep it off the chart., options: {values: [Early morning, Morning, Midday, Late afternoon, Early evening, Evening, Late evening, Late night, Midnight, Before dawn, Spring, Rainy season]}}
       - name: notes
         label: Notes lit on the keyboard
         type: select
