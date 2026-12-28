@@ -1,3 +1,4 @@
+{%- assign max = include.max | default: 2 -%}
 {%- capture ord -%}{% include concert-order.html %}{%- endcapture -%}{%- assign ord = ord | split: '~' -%}
 {%- capture sems -%}{%- endcapture -%}{%- capture shown -%}{%- endcapture -%}{%- capture rest -%}{%- endcapture -%}{%- assign n = 0 -%}{%- assign seen = '~' -%}
 {%- for u in ord -%}{%- assign c = site.concerts | where: 'url', u | first -%}{%- assign in_c = false -%}
@@ -6,7 +7,7 @@
 {%- if include.raga and i.ragas contains include.raga -%}{%- assign hit = true -%}{%- endif -%}
 {%- if hit -%}{%- assign in_c = true -%}
 {%- if i.video and i.video != '' -%}{%- capture vk -%}~{{ i.video }}~{%- endcapture -%}{%- unless seen contains vk -%}{%- assign seen = seen | append: vk -%}
-{%- if n < 2 and i.no_embed != true -%}{%- assign n = n | plus: 1 -%}{%- capture shown -%}{{ shown }}<figure>{% include video.html link=i.video title=i.title %}<figcaption><a href="{{ c.url | relative_url }}">{{ c.title }}</a></figcaption></figure>{%- endcapture -%}
+{%- if n < max and i.no_embed != true -%}{%- assign n = n | plus: 1 -%}{%- capture shown -%}{{ shown }}<figure>{% include video.html link=i.video title=i.title %}<figcaption><a href="{{ c.url | relative_url }}">{{ c.title }}</a></figcaption></figure>{%- endcapture -%}
 {%- else -%}{%- capture rest -%}{{ rest }}<li><a href="{{ i.video | escape }}">{{ i.title | escape }}</a> ({{ c.title }})</li>{%- endcapture -%}{%- endif -%}{%- endunless -%}{%- endif -%}
 {%- endif -%}{%- endfor -%}
 {%- if in_c -%}{%- capture sems -%}{{ sems }}<li><a href="{{ c.url | relative_url }}">{{ c.title }}</a></li>{%- endcapture -%}{%- endif -%}{%- endfor -%}
@@ -14,7 +15,7 @@
 {%- for pass in (1..2) -%}{%- if pass == 1 -%}{%- assign pool = include.own -%}{%- else -%}{%- assign pool = include.others -%}{%- endif -%}{%- for d in pool -%}{%- for e in d.extra_videos -%}
 {%- if e.when and e.when != '' -%}{%- capture wk -%}~{{ e.when }}~{%- endcapture -%}{%- unless whens contains wk -%}{%- assign whens = whens | append: wk -%}{%- capture sems -%}{{ sems }}<li>{{ e.when }}</li>{%- endcapture -%}{%- endunless -%}{%- endif -%}
 {%- capture vk -%}~{{ e.video }}~{%- endcapture -%}{%- unless seen contains vk -%}{%- assign seen = seen | append: vk -%}
-{%- if n < 2 and e.no_embed != true -%}{%- assign n = n | plus: 1 -%}{%- capture shown -%}{{ shown }}<figure>{% include video.html link=e.video title=e.title %}<figcaption>{{ e.when }}</figcaption></figure>{%- endcapture -%}
+{%- if n < max and e.no_embed != true -%}{%- assign n = n | plus: 1 -%}{%- capture shown -%}{{ shown }}<figure>{% include video.html link=e.video title=e.title %}<figcaption>{{ e.when }}</figcaption></figure>{%- endcapture -%}
 {%- else -%}{%- capture rest -%}{{ rest }}<li><a href="{{ e.video | escape }}">{{ e.title | escape }}</a>{% if e.when %} ({{ e.when }}){% endif %}</li>{%- endcapture -%}{%- endif -%}{%- endunless -%}
 {%- endfor -%}{%- endfor -%}{%- endfor -%}
 {%- if sems != '' -%}<h2>Performed</h2><ul class="inline">{{ sems }}</ul>{%- endif -%}

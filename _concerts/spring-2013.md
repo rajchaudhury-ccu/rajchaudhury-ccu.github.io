@@ -21,7 +21,7 @@ program:
     video: "https://youtu.be/e-NRpklM3yU"
     ragas:
       - "behaag"
-  - title: "Shukno Patar Nazrulgeeti"
+  - title: "Shukno Patar Nazrulgeeti (with dance by Gauri and Sunny)"
     video: "https://youtu.be/LOcEiywlrcs"
     songs:
       - "shukno-patar-nupur-paye"

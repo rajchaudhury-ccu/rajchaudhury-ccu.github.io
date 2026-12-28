@@ -20,7 +20,7 @@ program:
     no_embed: true
     songs:
       - "sangacchadhwam-rig-veda"
-  - title: "Aaj Dhaner Khete Rabindrasangeet"
+  - title: "Aaj Dhaner Khete Rabindrasangeet (with dance)"
     video: "https://youtu.be/c1TuQ7y8Zjo"
     no_embed: true
     songs:

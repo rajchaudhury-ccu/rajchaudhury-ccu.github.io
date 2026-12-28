@@ -175,3 +175,6 @@ dialog.viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 @media(max-width:560px){.kind-grid{grid-template-columns:1fr}.kind-grid>div:first-child{grid-column:auto}.kind-grid>div:first-child ul{columns:1}}
 @media(max-width:1180px){.kinds .wide{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:560px){.kinds .wide{grid-template-columns:1fr 1fr}}
+/* Videos side by side when a piece has several */
+.videos:has(figure+figure){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.25rem}
+.videos:has(figure+figure) figure{margin:0}.videos{margin-bottom:1.5rem}

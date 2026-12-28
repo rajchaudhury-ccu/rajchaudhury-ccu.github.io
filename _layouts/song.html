@@ -14,5 +14,5 @@ layout: default
 {{ content }}
 {% assign body = content | strip %}{% if page.files and page.files.size > 0 %}{% include files.html list=page.files %}{% elsif body == '' %}<p>Notes for this piece have not been posted yet.</p>{% endif %}
 {% capture want %}~{{ me }}~{% endcapture %}{% assign own = site.songs | where: 'url', page.url %}
-{% include performances.html want=want own=own %}
+{% include performances.html want=want own=own max=8 %}
 </article>
