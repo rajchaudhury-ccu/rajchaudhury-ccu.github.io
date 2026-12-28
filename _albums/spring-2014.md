@@ -33,7 +33,7 @@ photos:
   - image: /images/spring-2014/img-4014.jpg
     caption: "Shiladitya on Harmonium"
   - image: /images/spring-2014/img-4005.jpg
-    caption: "Andrea, Enniked, and Shiladitya"
+    caption: "Andrea, Aniket, and Shiladitya"
   - image: /images/spring-2014/img-4000.jpg
     caption: "Lexy on Harmonium"
   - image: /images/spring-2014/zach-ecommerce.jpg
