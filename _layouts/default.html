@@ -8,7 +8,7 @@
 <meta name="description" content="{% if page.collection == 'albums' %}{{ heading | escape }}. {% elsif page.collection %}{{ heading | escape }}: notes, recordings and performances. {% endif %}{{ site.description | escape }}">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;600;700&family=Tiro+Bangla&display=swap">
-<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
 </head>
 <body>
@@ -24,6 +24,6 @@
 <div><p class="foot-name">South Alabama Indian Music Ensemble</p><p>{{ st.footer_text }}</p></div>
 <div><p><a href="https://www.youtube.com/cnumusc118">Concert videos on YouTube</a><br><a href="https://www.facebook.com/AuburnIndianMusic">Facebook page</a></p>{% include search-form.html id="foot-q" %}</div>
 </div></footer>
-<script src="{{ '/assets/site.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>

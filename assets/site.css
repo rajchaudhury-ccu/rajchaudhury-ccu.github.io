@@ -59,8 +59,8 @@ p{text-wrap:pretty}
 
 /* Day of ragas: the opening picture */
 .day{position:relative;overflow:hidden;color:#fff;background:#0b1433}
-.day-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));min-height:min(700px,86vh)}
-.day-band{display:flex;flex-direction:column;justify-content:flex-end;padding:300px clamp(14px,1.7vw,28px) 36px;position:relative}
+.day-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));min-height:max(560px,min(700px,calc(100svh - 170px)))}
+.day-band{display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(150px,14vw,200px) clamp(14px,1.7vw,28px) 36px;position:relative}
 .day-band h3{font-size:clamp(1.05rem,1.35vw,1.3rem);font-weight:600;margin:0 0 .5rem}
 .day-band ul{list-style:none;margin:0;padding:0}
 .day-band li{margin:0}
@@ -149,18 +149,19 @@ dialog.viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 .viewer .cap{margin:0;padding:.75rem 1rem 1.1rem;text-align:center;min-height:3.5rem}
 .viewer :focus-visible{outline-color:var(--haldi)}
 
-/* Front page: title, kinds of music, sun and moon */
-.home{padding-top:clamp(1.5rem,3vw,2.5rem)}
-.home .wide{display:block}
-.masthead h1{margin:0;font-size:clamp(2.3rem,5.4vw,4.4rem);line-height:1.02}
-.masthead p{margin:.6rem 0 1rem;font-size:clamp(1.15rem,1.7vw,1.4rem);line-height:1.35}
-.kinds{background:var(--night);color:#fff;padding:.55rem var(--side)}
-.kinds .wide{display:flex;flex-wrap:wrap;gap:0 1.5rem}
-.kinds span{padding:.4rem 0;color:var(--haldi)}
-.kinds a{color:#fff;font-weight:600;text-decoration:none;padding:.4rem 0}.kinds a:hover{text-decoration:underline;text-decoration-thickness:2px}
-.kinds :focus-visible{outline-color:var(--haldi)}
-.sun{position:absolute;z-index:1;left:50%;top:112px;translate:-50% 0;width:min(156px,15vw);aspect-ratio:1;border-radius:50%;background:linear-gradient(#ffe08a,#ffb04a);pointer-events:none}
-.moon{position:absolute;z-index:1;left:90%;top:60px;translate:-50% 0;width:min(104px,10vw);pointer-events:none}
+/* Front page: title, song links, sun and moon */
+.home{padding-block:.9rem .7rem}
+.home .wide{align-items:flex-end}
+.home nav{gap:0 1.15rem}
+.masthead h1{margin:0;font-size:clamp(1.75rem,2.8vw,2.3rem);line-height:1.1}
+.masthead p{margin:.1rem 0 0;font-size:1.05rem;line-height:1.35}
+.kinds{padding:.25rem var(--side) .9rem}
+.kinds .wide{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:.5rem}
+.kinds a{display:flex;align-items:center;justify-content:center;min-height:2.6rem;padding:.35rem .25rem;border-radius:4px;color:#17201f;font-size:.97rem;font-weight:600;line-height:1.15;text-align:center;text-decoration:none}
+.kinds a:nth-child(4n+1){background:#f9c49a}.kinds a:nth-child(4n+2){background:#fbdc7c}.kinds a:nth-child(4n+3){background:#f6bccd}.kinds a:nth-child(4n){background:#c9d6f5}
+.kinds a:hover{background:var(--gulal);color:#fff}
+.sun{position:absolute;z-index:1;left:50%;top:68px;translate:-50% 0;width:min(15.6vw,230px);aspect-ratio:1;border-radius:50%;background:linear-gradient(#ffe08a,#ffb04a);pointer-events:none}
+.moon{position:absolute;z-index:1;left:90%;top:28px;translate:-50% 0;width:min(10.4vw,150px);height:auto;pointer-events:none}
 .more-music .lead{max-width:38rem}
 .kind-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem 2.5rem;margin-top:2rem}
 .kind-grid>div{border-top:4px solid var(--gulal);padding-top:1rem}
@@ -170,6 +171,7 @@ dialog.viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 .kind-grid ul{list-style:none;margin:0;padding:0}.kind-grid li{break-inside:avoid;margin:0}
 .kind-grid li a{display:block;padding:.3rem 0;font-weight:600;text-decoration:none}.kind-grid li a:hover{text-decoration:underline}
 .kind-grid .all{margin:.7rem 0 0}
-@media(max-width:860px){.kind-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.kinds .wide{gap:0 1.1rem}.moon{display:none}.sun{left:auto;right:22px;top:72px;translate:none;width:112px}}
+@media(max-width:860px){.kind-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.day-band:not(:first-child){padding-top:20px}.moon{display:none}.sun{left:auto;right:22px;top:72px;translate:none;width:112px}}
 @media(max-width:560px){.kind-grid{grid-template-columns:1fr}.kind-grid>div:first-child{grid-column:auto}.kind-grid>div:first-child ul{columns:1}}
-.day-title{padding-inline:max(var(--side),calc((100% - 1180px)/2))}
+@media(max-width:1180px){.kinds .wide{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:560px){.kinds .wide{grid-template-columns:1fr 1fr}}
