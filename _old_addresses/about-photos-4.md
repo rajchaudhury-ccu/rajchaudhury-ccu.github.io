@@ -1,4 +1,4 @@
 ---
 permalink: "/about/photos-4/"
-to: "/about/"
+to: "/photos/spring-2014/"
 ---

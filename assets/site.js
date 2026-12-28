@@ -44,3 +44,35 @@ document.addEventListener('click', function (e) {
   });
   if (hits.length) out.appendChild(ul);
 })();
+// Photos open large, with Previous and Next (arrow keys work too).
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('ul.album:not(.covers) a'));
+  if (!links.length || !window.HTMLDialogElement) return;
+  var d = document.createElement('dialog'), at = 0;
+  d.className = 'viewer'; d.setAttribute('aria-label', 'Photo viewer');
+  d.innerHTML = '<div class="bar"><span class="count" aria-live="polite"></span><button type="button" data-go="-1">Previous</button><button type="button" data-go="1">Next</button><button type="button" data-close>Close</button></div><img alt=""><p class="cap"></p>';
+  document.body.appendChild(d);
+  var img = d.querySelector('img');
+  function show(i) {
+    at = (i + links.length) % links.length;
+    var a = links[at], c = a.parentNode.querySelector('p');
+    img.src = a.href; img.alt = a.querySelector('img').alt;
+    d.querySelector('.cap').textContent = c ? c.textContent : '';
+    d.querySelector('.count').textContent = (at + 1) + ' of ' + links.length;
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault(); show(i); d.showModal();
+    });
+  });
+  d.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    if (b.dataset.go) show(at + Number(b.dataset.go)); else d.close();
+  });
+  d.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') show(at - 1); else if (e.key === 'ArrowRight') show(at + 1);
+  });
+  d.addEventListener('close', function () { links[at].focus(); });
+})();

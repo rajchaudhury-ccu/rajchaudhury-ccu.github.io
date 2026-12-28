@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<article class="page photos"><h1>{{ page.title | escape }}</h1>
+{% if page.details and page.details != '' %}<p>{{ page.details | escape | newline_to_br }}</p>{% endif %}
+{% if page.concert and page.concert != '' %}{% capture u %}/concerts/{{ page.concert }}/{% endcapture %}{% assign c = site.concerts | where: 'url', u | first %}{% if c %}<p><a href="{{ c.url | relative_url }}">{{ c.title | escape }} concert: program and videos</a></p>{% endif %}{% endif %}
+<ul class="album">{% for p in page.photos %}{% if p.image and p.image != '' %}{% include photo.html src=p.image caption=p.caption %}{% endif %}{% endfor %}{% for i in page.more_photos %}{% if i and i != '' %}{% include photo.html src=i caption='' %}{% endif %}{% endfor %}</ul>
+<p><a href="{{ '/photos/' | relative_url }}">All photo albums</a></p>
+</article>

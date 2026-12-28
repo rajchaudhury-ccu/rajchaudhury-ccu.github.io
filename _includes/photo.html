@@ -1,0 +1,1 @@
+<li><a href="{{ include.src | relative_url }}"><img src="{{ include.src | relative_url }}" alt="{% if include.caption and include.caption != '' %}{{ include.caption | escape }}{% else %}Photo from {{ page.title | escape }}{% endif %}" loading="lazy" decoding="async"></a>{% if include.caption and include.caption != '' %}<p>{{ include.caption | escape }}</p>{% endif %}</li>

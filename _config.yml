@@ -13,11 +13,13 @@ collections:
   ragas: {output: true, permalink: "/ragas/:name/"}
   songs: {output: true, permalink: "/songs/:name/"}
   concerts: {output: true, permalink: "/concerts/:name/"}
+  albums: {output: true, permalink: "/photos/:name/"}
   old_addresses: {output: true}
 defaults:
   - {scope: {path: "", type: ragas}, values: {layout: raga}}
   - {scope: {path: "", type: songs}, values: {layout: song}}
   - {scope: {path: "", type: concerts}, values: {layout: concert}}
+  - {scope: {path: "", type: albums}, values: {layout: album}}
   - {scope: {path: "", type: old_addresses}, values: {layout: moved, sitemap: false}}
   - {scope: {path: "wp-content"}, values: {sitemap: false}}
   - {scope: {path: "pages/practice.md"}, values: {layout: practice, permalink: /practice/}}

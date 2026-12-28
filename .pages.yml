@@ -8,6 +8,12 @@ media:
     label: Files from the old site
     input: wp-content/uploads
     output: /wp-content/uploads
+  - name: photos
+    label: Photos
+    input: images
+    output: /images
+    extensions: [jpg, jpeg, png, webp]
+    maxsize: 10MB
 settings:
   content:
     merge: true
@@ -131,6 +137,29 @@ content:
         fields:
           - {name: title, label: Title, type: string, required: true}
           - {name: video, label: YouTube link, type: string, required: true}
+  - name: albums
+    label: Photo albums
+    type: collection
+    path: _albums
+    filename: {template: "{primary}.md", field: false}
+    subfolders: false
+    create: {label: Add an album}
+    view: {fields: [title, sort_date], primary: title, sort: [title, sort_date], search: [title], default: {sort: sort_date, order: desc}}
+    fields:
+      - {name: title, label: Album name, type: string, required: true, description: "For example: Spring 2027 concert"}
+      - {name: sort_date, label: Date, type: date, required: true, description: Puts the albums in order. It is not shown.}
+      - {name: details, label: About these photos, type: text, description: Optional. Where and when they were taken.}
+      - {name: concert, label: Concert, type: reference, description: Optional. Links this album and the concert page to each other., options: {collection: concerts, value: "{basename}", label: "{fields.title}", search: fields.title}}
+      - {name: more_photos, label: Add several photos at once, type: image, description: "JPG, PNG or WebP under 10 MB each. In Apple Photos, choose File > Export > Export Photos, then JPEG, size Large, with Location Information off. These photos have no captions.", options: {media: photos, multiple: true}}
+      - name: photos
+        label: Photos with captions
+        type: object
+        description: Drag to reorder. The first photo is the album cover.
+        list:
+          collapsible: {collapsed: true, summary: "{fields.caption}"}
+        fields:
+          - {name: image, label: Photo, type: image, required: true, options: {media: photos}}
+          - {name: caption, label: Caption, type: string}
   - name: semester
     label: This semester
     type: file

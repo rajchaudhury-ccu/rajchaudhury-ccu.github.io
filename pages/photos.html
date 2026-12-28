@@ -1,0 +1,7 @@
+---
+layout: default
+title: Photos
+permalink: /photos/
+---
+<article class="page photos"><h1>Photos</h1><p>Concerts, festivals and classes, newest first.</p>
+{% assign al = site.albums | sort: 'sort_date' | reverse %}<ul class="album covers">{% for a in al %}{% assign ph = a.photos | map: 'image' | compact %}{% assign cover = ph | first %}{% unless cover %}{% assign cover = a.more_photos | first %}{% endunless %}{% assign n = ph.size | plus: a.more_photos.size %}{% if cover %}<li><a href="{{ a.url | relative_url }}"><img src="{{ cover | relative_url }}" alt="" loading="lazy" decoding="async"><strong>{{ a.title | escape }}</strong></a><p>{{ n }} photo{% if n != 1 %}s{% endif %}</p></li>{% endif %}{% endfor %}</ul></article>
