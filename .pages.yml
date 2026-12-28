@@ -115,8 +115,10 @@ content:
     type: file
     path: _data/settings.yml
     fields:
-      - {name: site_name, label: Site name, type: string, required: true}
-      - {name: home_heading, label: Home page heading, type: string}
+      - {name: site_name, label: Site title, type: string, required: true}
+      - {name: tagline, label: Subtitle, type: string}
+      - {name: home_heading, label: Heading over the raga chart, type: string}
+      - {name: home_songs, label: Songs named on the front page, type: reference, description: "Shown under their type, such as Bhajans or Film songs.", options: {collection: songs, multiple: true, value: "{basename}", label: "{fields.title}", search: fields.title}}
       - {name: class_heading, label: Class heading, type: string}
       - {name: class_text, label: Class times and place, type: text}
       - {name: register_link, label: Registration link, type: string}

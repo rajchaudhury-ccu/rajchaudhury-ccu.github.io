@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 {% assign st = site.data.settings %}{% assign heading = page.title %}{% if page.collection == 'ragas' %}{% capture heading %}Raga {{ page.title }}{% endcapture %}{% elsif page.collection == 'albums' %}{% capture heading %}Photos: {{ page.title }}{% endcapture %}{% elsif page.url == '/this-semester/' %}{% capture heading %}This semester: {{ page.title }}{% endcapture %}{% endif %}
-<title>{% if page.url == '/' %}{{ st.site_name }}: {{ st.home_heading }}{% else %}{{ heading | escape }} | {{ st.site_name }}{% endif %}</title>
+<title>{% if page.url == '/' %}{{ st.site_name }}: {{ st.tagline }}{% else %}{{ heading | escape }} | {{ st.site_name }}{% endif %}</title>
 <meta name="description" content="{% if page.collection == 'albums' %}{{ heading | escape }}. {% elsif page.collection %}{{ heading | escape }}: notes, recordings and performances. {% endif %}{{ site.description | escape }}">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;600;700&family=Tiro+Bangla&display=swap">
@@ -13,8 +13,8 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head"><div class="wide">
-<a class="site-name" href="{{ '/' | relative_url }}">{{ st.site_name }}</a>
+<header class="site-head{% if page.url == '/' %} home{% endif %}"><div class="wide">
+{% if page.url == '/' %}<div class="masthead"><h1>{{ st.site_name | escape }}</h1>{% if st.tagline and st.tagline != '' %}<p>{{ st.tagline | escape }}</p>{% endif %}</div>{% else %}<a class="site-name" href="{{ '/' | relative_url }}">{{ st.site_name | escape }}</a>{% endif %}
 <nav aria-label="Main">{% assign nav = 'This semester,Ragas,Songs,Concerts,Photos,Practice,Classes,About' | split: ',' %}{% for n in nav %}{% assign low = n | downcase | replace: ' ', '-' %}{% capture u %}/{{ low }}/{% endcapture %}<a href="{{ u | relative_url }}"{% if page.url == u %} aria-current="page"{% endif %}>{{ n }}</a>{% endfor %}</nav>
 </div></header>
 <main id="main">

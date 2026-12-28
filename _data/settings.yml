@@ -1,4 +1,5 @@
-site_name: Auburn/MobileSangeet
+site_name: Exploring the music of North India
+tagline: Learning through university-based Indian music ensembles
 home_heading: Ragas from dawn to midnight
 class_heading: Learn with us in Mobile or on Zoom
 class_text: >-
@@ -9,3 +10,25 @@ register_link: https://continuinged.southalabama.edu/southalabama/course/course.
 footer_text: >-
   Directed by S. Raj Chaudhury at the University of South Alabama in Mobile.
   Notes and recordings are shared for class use.
+home_songs:
+  - gayatri-mantra
+  - asato-ma-sadgamaya
+  - sangacchadhwam-rig-veda
+  - ekla-cholo-re-teri-awaaz
+  - purano-sei-diner-kotha
+  - tomar-khola-hawa
+  - aaj-dhaner-khete
+  - ki-gabo-ami-ki-shunabo
+  - alo-amar-alo
+  - raghupati-raghava-raja-ram
+  - om-jai-jagadish-hare
+  - keshava-madhava
+  - allah-megh-de
+  - sohag-chand-badani
+  - o-amar-daradi-aage-janle
+  - humko-man-ki-shakti-dena
+  - mile-sur-mera-tumhara
+  - mere-sapno-ki-rani
+  - jayati-jaya-ma-jaya-saraswati
+  - shishire-shishire
+  - tumi-nirmolo-koro

@@ -1,10 +1,10 @@
 - {name: Bandish, plural: Bandishes and taranas}
-- {name: Rabindrasangeet, plural: Rabindrasangeet}
-- {name: Brahmasangeet, plural: Brahmasangeet}
-- {name: Bhajan, plural: Bhajans}
-- {name: Sanskrit verse, plural: Sanskrit verses}
-- {name: Nazrulgeeti, plural: Nazrulgeeti}
-- {name: Folk song, plural: Folk songs}
-- {name: Film song, plural: Film songs}
-- {name: Other song, plural: Other songs}
+- {name: Rabindrasangeet, about: "Songs of Rabindranath Tagore", plural: Rabindrasangeet}
+- {name: Brahmasangeet, about: "Hymns of the Brahmo Samaj", plural: Brahmasangeet}
+- {name: Bhajan, about: "Devotional songs", plural: Bhajans}
+- {name: Sanskrit verse, about: "Mantras and Vedic chant", plural: Sanskrit verses}
+- {name: Nazrulgeeti, about: "Songs of Kazi Nazrul Islam", plural: Nazrulgeeti}
+- {name: Folk song, about: "From Bengal and beyond", plural: Folk songs}
+- {name: Film song, about: "Favorites from Indian cinema", plural: Film songs}
+- {name: Other song, about: "Patriotic, seasonal and more", plural: Other songs}
 - {name: Tabla, plural: Tabla}
